@@ -1,0 +1,26 @@
+# Environment-specific settings (never commit this)
+.env
+.env.*
+
+# Django
+*.pyc
+__pycache__/
+db.sqlite3
+*.log
+
+# Uploads (user-uploaded files)
+uploads/
+
+# Model/ML artifacts (large files)
+*.pt
+best.pt/
+*.pkl
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# IDE
+.vscode/
+.idea/

@@ -1,0 +1,41 @@
+# ===== FRONTEND =====
+solar_frontend/frontend/node_modules/
+solar_frontend/frontend/dist/
+solar_frontend/frontend/.env
+solar_frontend/frontend/*.local
+
+# Lint artifacts (generated output, not source)
+solar_frontend/frontend/lint.json
+solar_frontend/frontend/lint_errors.txt
+solar_frontend/frontend/lint_output.txt
+solar_frontend/frontend/lint_output_clean.txt
+solar_frontend/frontend/lint_report.json
+
+# Bun lockfile (project uses npm)
+solar_frontend/frontend/bun.lockb
+
+# Large animation frames (~591 MB total — use Git LFS or host on CDN)
+solar_frontend/frontend/public/000*.png
+solar_frontend/frontend/public/001*.png
+solar_frontend/frontend/public/002*.png
+
+# ===== BACKEND =====
+solar_backend/backend/.env
+solar_backend/backend/.env.*
+solar_backend/backend/db.sqlite3
+solar_backend/backend/**/__pycache__/
+solar_backend/backend/**/*.pyc
+solar_backend/backend/uploads/
+
+# ML models (large binary files — version via DVC or share separately)
+solar_backend/backend/solar/*.pkl
+solar_backend/backend/solar/*.pt
+solar_backend/backend/solar/best.pt/
+
+# ===== SIMULATION =====
+solar_simulation/.pio/
+
+# ===== GENERAL =====
+.DS_Store
+Thumbs.db
+*.log
