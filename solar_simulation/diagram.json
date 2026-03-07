@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "author": "YOGHESWAR 10A",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "board-esp32-devkit-c-v4", "id": "esp", "top": 57.6, "left": 72.04, "attrs": {} },
+    {
+      "type": "wokwi-photoresistor-sensor",
+      "id": "ldr1",
+      "top": 3.2,
+      "left": -162.4,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r1",
+      "top": -53.65,
+      "left": -172.8,
+      "attrs": { "value": "10000" }
+    },
+    { "type": "wokwi-potentiometer", "id": "pot1", "top": -116.5, "left": -48.2, "attrs": {} },
+    { "type": "wokwi-potentiometer", "id": "pot2", "top": -116.5, "left": 105.4, "attrs": {} },
+    { "type": "wokwi-potentiometer", "id": "pot3", "top": -126.1, "left": 239.8, "attrs": {} },
+    { "type": "wokwi-dht22", "id": "dht1", "top": -9.3, "left": 340.2, "attrs": {} }
+  ],
+  "connections": [
+    [ "esp:TX", "$serialMonitor:RX", "", [] ],
+    [ "esp:RX", "$serialMonitor:TX", "", [] ],
+    [ "ldr1:VCC", "esp:3V3", "red", [ "h0" ] ],
+    [ "r1:2", "esp:34", "green", [ "v0" ] ],
+    [ "ldr1:GND", "esp:GND.1", "black", [ "h0" ] ],
+    [ "ldr1:AO", "esp:34", "green", [ "h0" ] ],
+    [ "pot1:VCC", "esp:3V3", "red", [ "v0" ] ],
+    [ "pot1:GND", "esp:GND.1", "black", [ "v0" ] ],
+    [ "pot1:SIG", "esp:35", "green", [ "v0" ] ],
+    [ "pot2:GND", "esp:GND.1", "black", [ "v28.8", "h28.8" ] ],
+    [ "pot2:VCC", "esp:3V3", "red", [ "v0" ] ],
+    [ "pot2:SIG", "esp:32", "green", [ "v0" ] ],
+    [ "esp:33", "pot3:SIG", "green", [ "h0" ] ],
+    [ "pot3:GND", "esp:GND.2", "black", [ "v0" ] ],
+    [ "pot3:VCC", "esp:3V3", "red", [ "v0" ] ],
+    [ "dht1:VCC", "esp:3V3", "red", [ "v0" ] ],
+    [ "dht1:SDA", "esp:4", "green", [ "v0" ] ],
+    [ "dht1:GND", "esp:GND.1", "black", [ "v105.6", "h-307.2" ] ]
+  ],
+  "dependencies": {}
+}
